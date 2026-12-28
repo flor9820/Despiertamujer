@@ -189,6 +189,18 @@ figure#fotos2 img:hover{
     border:2px solid #000;
 }
 
+figure#fotos3 img{
+    width:290px;
+    height:300px;
+    border-radius:10%;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+figure#fotos3 img:hover{
+    transform: scale(1.1);
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+    border:2px solid #000;
+}
+
 
 
 
@@ -280,7 +292,7 @@ figure#violencia3 img:hover{
                         /*pies de pagina*/
 footer {
     margin:0;
-    background-image: url("../Imagenes/pies.png");
+    background-image: url("../Imagenes/pies.webp");
     background-size: cover; /*ase que la imagen se adate al pies de pagina*/
     background-position: center;  /*centra la imagen*/
     background-repeat: no-repeat;  /*evita que la imagen se repita*/

@@ -169,6 +169,19 @@ figure#violencia3 img{
     box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
 }
 
+figure#fotos3{
+    text-align:center;
+    margin:0;
+}
+figure#fotos3 img{
+    display:block;
+    margin: 5px auto;
+    width:300px;
+    height:300px;
+    border-radius:10%;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+}
+
                       /*Novedades del programa*/
 div#Novedades{
     margin:0;
@@ -195,7 +208,7 @@ div#Novedades p#tituloN{
                        /*pies de pagina*/
 footer {
     margin:10px 0 0 0;
-    background-image: url("../Imagenes/pies.png"); /*fondo del pies de pagina*/
+    background-image: url("../Imagenes/pies.webp"); /*fondo del pies de pagina*/
     background-size: cover; /*ase que la imagen se adate al pies de pagina*/
     background-position: center;  /*centra la imagen*/
     background-repeat: no-repeat;  /*evita que la imagen se repita*/
